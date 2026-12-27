@@ -1,0 +1,671 @@
+{
+  "description": "Physical Venom 2 Back pod Heat (1->2->3) and Vibration (Steady->Intermittent->Pattern) button presses reported over BLE within ~200-260 ms, followed by 18V charger plug-in notifying state=03 (CHARGING) 66 ms before closing BLE.",
+  "captured_date": "2026-12-26",
+  "address": "AA:BB:CC:13:00:01",
+  "records": [
+    {
+      "kind": "CONNECTED_GREETING_OK",
+      "t": 0.0
+    },
+    {
+      "kind": "INIT_READ",
+      "label": "STATE",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "t": 0.1201
+    },
+    {
+      "kind": "INIT_READ",
+      "label": "HEAT",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "t": 0.2415
+    },
+    {
+      "kind": "INIT_READ",
+      "label": "VIBRATION",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "t": 0.3605
+    },
+    {
+      "kind": "INIT_READ",
+      "label": "TIME_REM",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "ee02",
+      "t": 0.4807
+    },
+    {
+      "kind": "INIT_READ",
+      "label": "ERROR",
+      "char_uuid": "b8690007-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "t": 0.6016
+    },
+    {
+      "kind": "INIT_READ",
+      "label": "BATTERY",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "5d",
+      "t": 0.7513
+    },
+    {
+      "kind": "INIT_READ",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9b03",
+      "t": 0.8712
+    },
+    {
+      "kind": "INIT_READ",
+      "label": "CHAR_0003",
+      "char_uuid": "b8690003-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "1900",
+      "t": 1.0517
+    },
+    {
+      "kind": "INIT_READ",
+      "label": "CHAR_0006",
+      "char_uuid": "b8690006-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "t": 1.1705
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9b03",
+      "value": null,
+      "enum_name": null,
+      "t": 1.6501
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9a03",
+      "value": null,
+      "enum_name": null,
+      "t": 2.6404
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9a03",
+      "value": null,
+      "enum_name": null,
+      "t": 3.6604
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9903",
+      "value": null,
+      "enum_name": null,
+      "t": 4.6505
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9903",
+      "value": null,
+      "enum_name": null,
+      "t": 5.6714
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9803",
+      "value": null,
+      "enum_name": null,
+      "t": 6.6608
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9803",
+      "value": null,
+      "enum_name": null,
+      "t": 7.6802
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9803",
+      "value": null,
+      "enum_name": null,
+      "t": 8.7003
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9703",
+      "value": null,
+      "enum_name": null,
+      "t": 9.6915
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9703",
+      "value": null,
+      "enum_name": null,
+      "t": 10.7118
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9703",
+      "value": null,
+      "enum_name": null,
+      "t": 11.7004
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "BATTERY",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "5c",
+      "value": 92,
+      "enum_name": null,
+      "t": 12.7207
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9603",
+      "value": null,
+      "enum_name": null,
+      "t": 12.7217
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "BATTERY",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "5d",
+      "value": 93,
+      "enum_name": null,
+      "t": 13.7111
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9503",
+      "value": null,
+      "enum_name": null,
+      "t": 13.7124
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "Stage 4c SPACEBAR button/charger mark #01",
+      "t": 13.8381
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "HEAT",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "value": 1,
+      "enum_name": "LEVEL_1",
+      "t": 14.0706
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9503",
+      "value": null,
+      "enum_name": null,
+      "t": 14.7305
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "Stage 4c SPACEBAR button/charger mark #02",
+      "t": 15.0813
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9503",
+      "value": null,
+      "enum_name": null,
+      "t": 15.7519
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9403",
+      "value": null,
+      "enum_name": null,
+      "t": 16.7408
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9403",
+      "value": null,
+      "enum_name": null,
+      "t": 17.761
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9303",
+      "value": null,
+      "enum_name": null,
+      "t": 18.7509
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9303",
+      "value": null,
+      "enum_name": null,
+      "t": 19.771
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9303",
+      "value": null,
+      "enum_name": null,
+      "t": 20.761
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9203",
+      "value": null,
+      "enum_name": null,
+      "t": 21.7822
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9203",
+      "value": null,
+      "enum_name": null,
+      "t": 22.8012
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9203",
+      "value": null,
+      "enum_name": null,
+      "t": 23.791
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "Stage 4c SPACEBAR button/charger mark #03",
+      "t": 24.6692
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9103",
+      "value": null,
+      "enum_name": null,
+      "t": 24.8112
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "HEAT",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "value": 2,
+      "enum_name": "LEVEL_2",
+      "t": 24.9313
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9103",
+      "value": null,
+      "enum_name": null,
+      "t": 25.8023
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9003",
+      "value": null,
+      "enum_name": null,
+      "t": 26.8211
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9003",
+      "value": null,
+      "enum_name": null,
+      "t": 27.8126
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "Stage 4c SPACEBAR button/charger mark #04",
+      "t": 28.0913
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "HEAT",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "03",
+      "value": 3,
+      "enum_name": "LEVEL_3",
+      "t": 28.3512
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "9003",
+      "value": null,
+      "enum_name": null,
+      "t": 28.8311
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8f03",
+      "value": null,
+      "enum_name": null,
+      "t": 29.8511
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8f03",
+      "value": null,
+      "enum_name": null,
+      "t": 30.8412
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8e03",
+      "value": null,
+      "enum_name": null,
+      "t": 31.8608
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8e03",
+      "value": null,
+      "enum_name": null,
+      "t": 32.852
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "Stage 4c SPACEBAR button/charger mark #05",
+      "t": 33.419
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "VIBRATION",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "value": 1,
+      "enum_name": "STEADY",
+      "t": 33.632
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8e03",
+      "value": null,
+      "enum_name": null,
+      "t": 33.8745
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8e03",
+      "value": null,
+      "enum_name": null,
+      "t": 34.861
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8d03",
+      "value": null,
+      "enum_name": null,
+      "t": 35.8821
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "Stage 4c SPACEBAR button/charger mark #06",
+      "t": 36.6409
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "VIBRATION",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "value": 2,
+      "enum_name": "INTERMITTENT",
+      "t": 36.872
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8d03",
+      "value": null,
+      "enum_name": null,
+      "t": 36.9044
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8c03",
+      "value": null,
+      "enum_name": null,
+      "t": 37.8911
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8c03",
+      "value": null,
+      "enum_name": null,
+      "t": 38.9112
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8c03",
+      "value": null,
+      "enum_name": null,
+      "t": 39.9012
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "Stage 4c SPACEBAR button/charger mark #07",
+      "t": 39.9705
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "VIBRATION",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "03",
+      "value": 3,
+      "enum_name": "PATTERN",
+      "t": 40.1724
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8b03",
+      "value": null,
+      "enum_name": null,
+      "t": 40.9223
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8b03",
+      "value": null,
+      "enum_name": null,
+      "t": 41.9112
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8a03",
+      "value": null,
+      "enum_name": null,
+      "t": 42.9313
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8a03",
+      "value": null,
+      "enum_name": null,
+      "t": 43.9813
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8a03",
+      "value": null,
+      "enum_name": null,
+      "t": 44.9418
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8903",
+      "value": null,
+      "enum_name": null,
+      "t": 45.9612
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8903",
+      "value": null,
+      "enum_name": null,
+      "t": 46.9517
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8903",
+      "value": null,
+      "enum_name": null,
+      "t": 47.9716
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8803",
+      "value": null,
+      "enum_name": null,
+      "t": 48.9614
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8803",
+      "value": null,
+      "enum_name": null,
+      "t": 49.982
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8803",
+      "value": null,
+      "enum_name": null,
+      "t": 51.0032
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8703",
+      "value": null,
+      "enum_name": null,
+      "t": 51.9917
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8703",
+      "value": null,
+      "enum_name": null,
+      "t": 53.0117
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "TEMP_01F",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8703",
+      "value": null,
+      "enum_name": null,
+      "t": 54.032
+    },
+    {
+      "kind": "NOTIFY",
+      "label": "STATE",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "03",
+      "value": 3,
+      "enum_name": "CHARGING",
+      "t": 54.753
+    },
+    {
+      "kind": "BLE_DISCONNECTED",
+      "t": 54.8192
+    }
+  ]
+}

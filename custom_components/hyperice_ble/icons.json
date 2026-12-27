@@ -1,0 +1,86 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "heating": {
+        "default": "mdi:fire",
+        "state": {
+          "off": "mdi:fire-off"
+        }
+      }
+    },
+    "button": {
+      "pause_session": {
+        "default": "mdi:pause-circle-outline"
+      },
+      "start_session": {
+        "default": "mdi:play-circle-outline"
+      },
+      "stop_session": {
+        "default": "mdi:stop-circle-outline"
+      }
+    },
+    "number": {
+      "duration": {
+        "default": "mdi:timer-cog-outline"
+      }
+    },
+    "select": {
+      "heat": {
+        "default": "mdi:fire",
+        "state": {
+          "off": "mdi:fire-off"
+        }
+      },
+      "vibration": {
+        "default": "mdi:vibrate",
+        "state": {
+          "off": "mdi:vibrate-off"
+        }
+      }
+    },
+    "sensor": {
+      "fault": {
+        "default": "mdi:alert-circle-outline",
+        "state": {
+          "none": "mdi:check-circle-outline"
+        }
+      },
+      "heat_setting": {
+        "default": "mdi:fire",
+        "state": {
+          "off": "mdi:fire-off"
+        }
+      },
+      "last_sync": {
+        "default": "mdi:sync"
+      },
+      "remaining_time": {
+        "default": "mdi:timer-outline"
+      },
+      "session_state": {
+        "default": "mdi:power-standby",
+        "state": {
+          "charging": "mdi:battery-charging",
+          "running": "mdi:radiator"
+        }
+      },
+      "target_temperature": {
+        "default": "mdi:thermometer-check"
+      },
+      "vibration_setting": {
+        "default": "mdi:vibrate",
+        "state": {
+          "off": "mdi:vibrate-off"
+        }
+      },
+      "wrap_temperature": {
+        "default": "mdi:thermometer"
+      }
+    }
+  },
+  "services": {
+    "start_routine": {
+      "service": "mdi:fire"
+    }
+  }
+}

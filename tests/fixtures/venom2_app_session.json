@@ -1,0 +1,2231 @@
+{
+  "description": "Chronological ATT writes, reads, and notifications between Hyperice app v2.8.1 and Venom 2 Back (FW 1.9.6) across 0xFEE2 greeting, duration 300..1800s, vibration 0..3, heat 0..3, start, 1 Hz countdown, battery load sag, pause, resume, and end.",
+  "captured_date": "2026-12-26",
+  "address": "AA:BB:CC:13:00:01",
+  "records": [
+    {
+      "kind": "ACTION_MARK",
+      "note": "Stage 3b: Zero-cloud 16B 0xFEE2 session greeting check (holding 12s vs 3.37s timeout)",
+      "t": 0.0
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "0000fee2-0000-1000-8000-00805f9b34fb",
+      "hex": "1020304050607001ede3e62eea68f7e8",
+      "is_dfu_magic": false,
+      "field": "secure_auth",
+      "value": null,
+      "enum_name": null,
+      "t": 61.7684
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "00002902-0000-1000-8000-00805f9b34fb",
+      "hex": "0100",
+      "is_dfu_magic": false,
+      "field": "unknown_characteristic",
+      "value": null,
+      "enum_name": null,
+      "t": 61.7932
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "00002902-0000-1000-8000-00805f9b34fb",
+      "hex": "0100",
+      "is_dfu_magic": false,
+      "field": "unknown_characteristic",
+      "value": null,
+      "enum_name": null,
+      "t": 61.8269
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "00002902-0000-1000-8000-00805f9b34fb",
+      "hex": "0100",
+      "is_dfu_magic": false,
+      "field": "unknown_characteristic",
+      "value": null,
+      "enum_name": null,
+      "t": 61.8883
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "00002902-0000-1000-8000-00805f9b34fb",
+      "hex": "0100",
+      "is_dfu_magic": false,
+      "field": "unknown_characteristic",
+      "value": null,
+      "enum_name": null,
+      "t": 61.9801
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "00002902-0000-1000-8000-00805f9b34fb",
+      "hex": "0100",
+      "is_dfu_magic": false,
+      "field": "unknown_characteristic",
+      "value": null,
+      "enum_name": null,
+      "t": 62.0406
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "00002902-0000-1000-8000-00805f9b34fb",
+      "hex": "0100",
+      "is_dfu_magic": false,
+      "field": "unknown_characteristic",
+      "value": null,
+      "enum_name": null,
+      "t": 62.1037
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "00002a26-0000-1000-8000-00805f9b34fb",
+      "t": 62.1632
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "00002a26-0000-1000-8000-00805f9b34fb",
+      "hex": "312e392e36",
+      "field": "firmware_revision",
+      "value": "1.9.6",
+      "enum_name": null,
+      "t": 62.2122
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "00002a26-0000-1000-8000-00805f9b34fb",
+      "t": 62.2197
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "00002a26-0000-1000-8000-00805f9b34fb",
+      "hex": "312e392e36",
+      "field": "firmware_revision",
+      "value": "1.9.6",
+      "enum_name": null,
+      "t": 62.3317
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 62.3792
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8403",
+      "field": "remaining_seconds",
+      "value": 900,
+      "enum_name": null,
+      "t": 62.4211
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "t": 62.6086
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "field": "heat_level",
+      "value": 0,
+      "enum_name": "OFF",
+      "t": 62.6917
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "t": 62.719
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "field": "vibration_pattern",
+      "value": 0,
+      "enum_name": "OFF",
+      "t": 62.7814
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "t": 62.8139
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "64",
+      "field": "battery_percent",
+      "value": 100,
+      "enum_name": null,
+      "t": 62.8716
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "vibration_pattern",
+      "value": 1,
+      "enum_name": "STEADY",
+      "t": 124.0531
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "vibration_pattern",
+      "value": 1,
+      "enum_name": "STEADY",
+      "t": 124.1004
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: select Vibration = Steady (1)",
+      "t": 125.1217
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 125.6006
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8403",
+      "field": "remaining_seconds",
+      "value": 900,
+      "enum_name": null,
+      "t": 125.6606
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 125.7146
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8403",
+      "field": "remaining_seconds",
+      "value": 900,
+      "enum_name": null,
+      "t": 125.7498
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "b004",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 1200,
+      "enum_name": null,
+      "t": 125.7576
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "b004",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 1200,
+      "enum_name": null,
+      "t": 125.8104
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Duration + (#1, Heat=0)",
+      "t": 126.7049
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 127.1512
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "b004",
+      "field": "remaining_seconds",
+      "value": 1200,
+      "enum_name": null,
+      "t": 127.1904
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 127.1981
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "b004",
+      "field": "remaining_seconds",
+      "value": 1200,
+      "enum_name": null,
+      "t": 127.2497
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "dc05",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 1500,
+      "enum_name": null,
+      "t": 127.2569
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "dc05",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 1500,
+      "enum_name": null,
+      "t": 127.3103
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Duration + (#2, Heat=0)",
+      "t": 128.249
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 128.7039
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "dc05",
+      "field": "remaining_seconds",
+      "value": 1500,
+      "enum_name": null,
+      "t": 128.7504
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 128.7565
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "dc05",
+      "field": "remaining_seconds",
+      "value": 1500,
+      "enum_name": null,
+      "t": 128.8102
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "0807",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 1800,
+      "enum_name": null,
+      "t": 128.8155
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "0807",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 1800,
+      "enum_name": null,
+      "t": 128.8707
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Duration + (#3, Heat=0)",
+      "t": 129.8052
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 130.2654
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "0807",
+      "field": "remaining_seconds",
+      "value": 1800,
+      "enum_name": null,
+      "t": 130.3091
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Duration + (#4, Heat=0)",
+      "t": 131.355
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 134.3567
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "0807",
+      "field": "remaining_seconds",
+      "value": 1800,
+      "enum_name": null,
+      "t": 134.4201
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 134.4273
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "0807",
+      "field": "remaining_seconds",
+      "value": 1800,
+      "enum_name": null,
+      "t": 134.4802
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "dc05",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 1500,
+      "enum_name": null,
+      "t": 134.487
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "dc05",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 1500,
+      "enum_name": null,
+      "t": 134.5402
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Duration - (#1, Heat=0)",
+      "t": 135.4703
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 135.9095
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "dc05",
+      "field": "remaining_seconds",
+      "value": 1500,
+      "enum_name": null,
+      "t": 135.9491
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 135.9552
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "dc05",
+      "field": "remaining_seconds",
+      "value": 1500,
+      "enum_name": null,
+      "t": 136.0091
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "b004",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 1200,
+      "enum_name": null,
+      "t": 136.0163
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "b004",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 1200,
+      "enum_name": null,
+      "t": 136.07
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Duration - (#2, Heat=0)",
+      "t": 137.0082
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 137.4751
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "b004",
+      "field": "remaining_seconds",
+      "value": 1200,
+      "enum_name": null,
+      "t": 137.5095
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 137.5161
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "b004",
+      "field": "remaining_seconds",
+      "value": 1200,
+      "enum_name": null,
+      "t": 137.5696
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8403",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 900,
+      "enum_name": null,
+      "t": 137.5759
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8403",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 900,
+      "enum_name": null,
+      "t": 137.6302
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Duration - (#3, Heat=0)",
+      "t": 138.5662
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 139.0315
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8403",
+      "field": "remaining_seconds",
+      "value": 900,
+      "enum_name": null,
+      "t": 139.0697
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 139.0767
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8403",
+      "field": "remaining_seconds",
+      "value": 900,
+      "enum_name": null,
+      "t": 139.1295
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5802",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 600,
+      "enum_name": null,
+      "t": 139.1367
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5802",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 600,
+      "enum_name": null,
+      "t": 139.1903
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Duration - (#4, Heat=0)",
+      "t": 140.1294
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 140.5841
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5802",
+      "field": "remaining_seconds",
+      "value": 600,
+      "enum_name": null,
+      "t": 140.6297
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "2c01",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 300,
+      "enum_name": null,
+      "t": 140.6366
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "2c01",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 300,
+      "enum_name": null,
+      "t": 140.6904
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Duration - (#5, Heat=0)",
+      "t": 141.6829
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 142.1468
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "2c01",
+      "field": "remaining_seconds",
+      "value": 300,
+      "enum_name": null,
+      "t": 142.1897
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Duration - (#6, Heat=0)",
+      "t": 143.2377
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 146.2011
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "2c01",
+      "field": "remaining_seconds",
+      "value": 300,
+      "enum_name": null,
+      "t": 146.2394
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 146.2456
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "2c01",
+      "field": "remaining_seconds",
+      "value": 300,
+      "enum_name": null,
+      "t": 146.2995
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5802",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 600,
+      "enum_name": null,
+      "t": 146.3048
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5802",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 600,
+      "enum_name": null,
+      "t": 146.3598
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Duration + (05:00 -> 10:00)",
+      "t": 147.3291
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 147.7529
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5802",
+      "field": "remaining_seconds",
+      "value": 600,
+      "enum_name": null,
+      "t": 147.7993
+    },
+    {
+      "kind": "ATT_READ_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "t": 147.8101
+    },
+    {
+      "kind": "ATT_READ_RSP",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5802",
+      "field": "remaining_seconds",
+      "value": 600,
+      "enum_name": null,
+      "t": 147.86
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8403",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 900,
+      "enum_name": null,
+      "t": 147.8674
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8403",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 900,
+      "enum_name": null,
+      "t": 147.9194
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Duration + (10:00 -> 15:00)",
+      "t": 148.8532
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "is_dfu_magic": false,
+      "field": "vibration_pattern",
+      "value": 2,
+      "enum_name": "INTERMITTENT",
+      "t": 149.2935
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "is_dfu_magic": false,
+      "field": "vibration_pattern",
+      "value": 2,
+      "enum_name": "INTERMITTENT",
+      "t": 149.3307
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: select Vibration = Intermittent (2)",
+      "t": 150.4077
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "03",
+      "is_dfu_magic": false,
+      "field": "vibration_pattern",
+      "value": 3,
+      "enum_name": "PATTERN",
+      "t": 150.8483
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "03",
+      "is_dfu_magic": false,
+      "field": "vibration_pattern",
+      "value": 3,
+      "enum_name": "PATTERN",
+      "t": 150.8896
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: select Vibration = Pattern (3)",
+      "t": 151.9469
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "is_dfu_magic": false,
+      "field": "vibration_pattern",
+      "value": 0,
+      "enum_name": "OFF",
+      "t": 152.4026
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "is_dfu_magic": false,
+      "field": "vibration_pattern",
+      "value": 0,
+      "enum_name": "OFF",
+      "t": 152.4493
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "state",
+      "value": 1,
+      "enum_name": "IDLING",
+      "t": 152.457
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: select Vibration = Off (0)",
+      "t": 153.4991
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "vibration_pattern",
+      "value": 1,
+      "enum_name": "STEADY",
+      "t": 153.9419
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "vibration_pattern",
+      "value": 1,
+      "enum_name": "STEADY",
+      "t": 153.9801
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: select Vibration = Steady (1) for active test",
+      "t": 155.054
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 1,
+      "enum_name": "LEVEL_1",
+      "t": 155.5195
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 1,
+      "enum_name": "LEVEL_1",
+      "t": 155.57
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: set Heat slider = Level 1",
+      "t": 156.5936
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 2,
+      "enum_name": "LEVEL_2",
+      "t": 159.5251
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 2,
+      "enum_name": "LEVEL_2",
+      "t": 159.5606
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: set Heat slider = Level 2",
+      "t": 160.6415
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "03",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 3,
+      "enum_name": "LEVEL_3",
+      "t": 163.5537
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "03",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 3,
+      "enum_name": "LEVEL_3",
+      "t": 163.6107
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: set Heat slider = Level 3",
+      "t": 164.6646
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 0,
+      "enum_name": "OFF",
+      "t": 167.5618
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 0,
+      "enum_name": "OFF",
+      "t": 167.6003
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: set Heat slider = Off (0)",
+      "t": 168.6786
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 1,
+      "enum_name": "LEVEL_1",
+      "t": 171.5514
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 1,
+      "enum_name": "LEVEL_1",
+      "t": 171.5901
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: set Heat slider = Level 1 for active session",
+      "t": 172.6628
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "is_dfu_magic": false,
+      "field": "state",
+      "value": 2,
+      "enum_name": "RUNNING",
+      "t": 175.6333
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "is_dfu_magic": false,
+      "field": "state",
+      "value": 2,
+      "enum_name": "RUNNING",
+      "t": 175.6694
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "38",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 56,
+      "enum_name": null,
+      "t": 176.0593
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8303",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 899,
+      "enum_name": null,
+      "t": 176.0602
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Start session (Heat=1, Vibration=Steady, Duration=15:00)",
+      "t": 176.7475
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "35",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 53,
+      "enum_name": null,
+      "t": 177.0794
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8203",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 898,
+      "enum_name": null,
+      "t": 177.0803
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "34",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 52,
+      "enum_name": null,
+      "t": 178.0691
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8103",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 897,
+      "enum_name": null,
+      "t": 178.0989
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "33",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 51,
+      "enum_name": null,
+      "t": 179.0892
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "8003",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 896,
+      "enum_name": null,
+      "t": 179.0901
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7f03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 895,
+      "enum_name": null,
+      "t": 180.0795
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "31",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 49,
+      "enum_name": null,
+      "t": 181.0993
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7e03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 894,
+      "enum_name": null,
+      "t": 181.1002
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7d03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 893,
+      "enum_name": null,
+      "t": 182.0891
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7c03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 892,
+      "enum_name": null,
+      "t": 183.1093
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "2f",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 47,
+      "enum_name": null,
+      "t": 184.129
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7b03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 891,
+      "enum_name": null,
+      "t": 184.1301
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "30",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 48,
+      "enum_name": null,
+      "t": 185.1194
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7a03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 890,
+      "enum_name": null,
+      "t": 185.1206
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "2f",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 47,
+      "enum_name": null,
+      "t": 186.1393
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7903",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 889,
+      "enum_name": null,
+      "t": 186.1405
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "2e",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 46,
+      "enum_name": null,
+      "t": 187.1291
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7803",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 888,
+      "enum_name": null,
+      "t": 187.1303
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7703",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 887,
+      "enum_name": null,
+      "t": 188.1494
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7603",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 886,
+      "enum_name": null,
+      "t": 189.1394
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7503",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 885,
+      "enum_name": null,
+      "t": 190.1593
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "2d",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 45,
+      "enum_name": null,
+      "t": 191.1792
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7403",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 884,
+      "enum_name": null,
+      "t": 191.2094
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7303",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 883,
+      "enum_name": null,
+      "t": 192.1693
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7203",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 882,
+      "enum_name": null,
+      "t": 193.1893
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "2c",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 44,
+      "enum_name": null,
+      "t": 194.1791
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7103",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 881,
+      "enum_name": null,
+      "t": 194.1803
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "7003",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 880,
+      "enum_name": null,
+      "t": 195.1993
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6f03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 879,
+      "enum_name": null,
+      "t": 196.2192
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "2b",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 43,
+      "enum_name": null,
+      "t": 197.209
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6e03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 878,
+      "enum_name": null,
+      "t": 197.2099
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6d03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 877,
+      "enum_name": null,
+      "t": 198.2291
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6c03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 876,
+      "enum_name": null,
+      "t": 199.2189
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "2a",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 42,
+      "enum_name": null,
+      "t": 200.2689
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6b03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 875,
+      "enum_name": null,
+      "t": 200.2698
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6a03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 874,
+      "enum_name": null,
+      "t": 201.2287
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6903",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 873,
+      "enum_name": null,
+      "t": 202.2487
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6803",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 872,
+      "enum_name": null,
+      "t": 203.2389
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6703",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 871,
+      "enum_name": null,
+      "t": 204.2589
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "29",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 41,
+      "enum_name": null,
+      "t": 205.2788
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6603",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 870,
+      "enum_name": null,
+      "t": 205.2801
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6503",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 869,
+      "enum_name": null,
+      "t": 206.2679
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6403",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 868,
+      "enum_name": null,
+      "t": 207.2877
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6303",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 867,
+      "enum_name": null,
+      "t": 208.2794
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6203",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 866,
+      "enum_name": null,
+      "t": 209.2988
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 2,
+      "enum_name": "LEVEL_2",
+      "t": 209.745
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 2,
+      "enum_name": "LEVEL_2",
+      "t": 209.8093
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6103",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 865,
+      "enum_name": null,
+      "t": 210.3183
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App (RUNNING): set Heat = Level 2",
+      "t": 210.8692
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "28",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 40,
+      "enum_name": null,
+      "t": 211.3081
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6003",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 864,
+      "enum_name": null,
+      "t": 211.3093
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "03",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 3,
+      "enum_name": "LEVEL_3",
+      "t": 211.8898
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "03",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 3,
+      "enum_name": "LEVEL_3",
+      "t": 211.9398
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5f03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 863,
+      "enum_name": null,
+      "t": 212.3287
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App (RUNNING): set Heat = Level 3",
+      "t": 212.9964
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "29",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 41,
+      "enum_name": null,
+      "t": 213.3182
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5e03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 862,
+      "enum_name": null,
+      "t": 213.3483
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 1,
+      "enum_name": "LEVEL_1",
+      "t": 214.0326
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "heat_level",
+      "value": 1,
+      "enum_name": "LEVEL_1",
+      "t": 214.0692
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "28",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 40,
+      "enum_name": null,
+      "t": 214.3384
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5d03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 861,
+      "enum_name": null,
+      "t": 214.3397
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App (RUNNING): set Heat = Level 1",
+      "t": 215.1393
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5c03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 860,
+      "enum_name": null,
+      "t": 215.3587
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "state",
+      "value": 1,
+      "enum_name": "IDLING",
+      "t": 216.1764
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "state",
+      "value": 1,
+      "enum_name": "IDLING",
+      "t": 216.2285
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "52",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 82,
+      "enum_name": null,
+      "t": 216.3481
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Pause",
+      "t": 217.2806
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "55",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 85,
+      "enum_name": null,
+      "t": 217.3683
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "56",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 86,
+      "enum_name": null,
+      "t": 218.3585
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "57",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 87,
+      "enum_name": null,
+      "t": 220.3675
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "is_dfu_magic": false,
+      "field": "state",
+      "value": 2,
+      "enum_name": "RUNNING",
+      "t": 221.4708
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "is_dfu_magic": false,
+      "field": "state",
+      "value": 2,
+      "enum_name": "RUNNING",
+      "t": 221.5083
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "2b",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 43,
+      "enum_name": null,
+      "t": 222.3781
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5b03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 859,
+      "enum_name": null,
+      "t": 222.3792
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Resume",
+      "t": 222.5822
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5a03",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 858,
+      "enum_name": null,
+      "t": 223.3979
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "2a",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 42,
+      "enum_name": null,
+      "t": 224.4175
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5903",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 857,
+      "enum_name": null,
+      "t": 224.4185
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "29",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 41,
+      "enum_name": null,
+      "t": 225.408
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5803",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 856,
+      "enum_name": null,
+      "t": 225.4092
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "2a",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 42,
+      "enum_name": null,
+      "t": 226.428
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5703",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 855,
+      "enum_name": null,
+      "t": 226.4289
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "29",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 41,
+      "enum_name": null,
+      "t": 227.4182
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5603",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 854,
+      "enum_name": null,
+      "t": 227.4188
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "5503",
+      "is_dfu_magic": false,
+      "field": "remaining_seconds",
+      "value": 853,
+      "enum_name": null,
+      "t": 228.4377
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "state",
+      "value": 1,
+      "enum_name": "IDLING",
+      "t": 228.5486
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "state",
+      "value": 1,
+      "enum_name": "IDLING",
+      "t": 228.5883
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "55",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 85,
+      "enum_name": null,
+      "t": 229.4283
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap Pause before End",
+      "t": 229.6638
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "56",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 86,
+      "enum_name": null,
+      "t": 230.4482
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "57",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 87,
+      "enum_name": null,
+      "t": 231.4668
+    },
+    {
+      "kind": "ATT_WRITE_REQ",
+      "dir": "TX",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "is_dfu_magic": false,
+      "field": "state",
+      "value": 1,
+      "enum_name": "IDLING",
+      "t": 233.1139
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap End routine",
+      "t": 234.2258
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "58",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 88,
+      "enum_name": null,
+      "t": 234.4682
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "59",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 89,
+      "enum_name": null,
+      "t": 236.4779
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap 'End routine' confirm",
+      "t": 238.7635
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "5a",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 90,
+      "enum_name": null,
+      "t": 240.5282
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "5b",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 91,
+      "enum_name": null,
+      "t": 245.5682
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "App: tap 'Yes, end routine' confirm button",
+      "t": 252.1489
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "5c",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 92,
+      "enum_name": null,
+      "t": 252.6179
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "5d",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 93,
+      "enum_name": null,
+      "t": 260.6577
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "5c",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 92,
+      "enum_name": null,
+      "t": 263.6876
+    },
+    {
+      "kind": "ATT_NOTIFY",
+      "dir": "RX",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "5d",
+      "is_dfu_magic": false,
+      "field": "battery_percent",
+      "value": 93,
+      "enum_name": null,
+      "t": 264.6775
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "Stage 4a: Reconnect after phone BLE drop to read autonomous mid-session state & stop vibration/heat",
+      "t": 381.1069
+    },
+    {
+      "kind": "ACTION_MARK",
+      "note": "Stage 4a: Standalone BLE write heat=00, vib=00, state=01 (IDLING)",
+      "t": 384.0244
+    }
+  ]
+}

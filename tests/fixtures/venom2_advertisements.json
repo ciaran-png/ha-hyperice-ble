@@ -1,0 +1,556 @@
+{
+  "description": "Retail Hyperice Venom 2 Back (FW 1.9.6) BLE advertisements across ESPHome proxy, macOS CoreBluetooth, and 2402 MHz Channel 37 receiver (312.5 ms + 0..10 ms advDelay, ADV_IND + empty SCAN_RSP).",
+  "captured_date": "2026-12-26",
+  "address": "AA:BB:CC:13:00:01",
+  "records": [
+    {
+      "kind": "ACTION_MARK",
+      "note": "SPACEBAR correlation mark #01",
+      "t": 0.0
+    },
+    {
+      "kind": "ESP32_BLE",
+      "true_mac": "AA:BB:CC:13:00:01",
+      "address_type": 1,
+      "rssi": -80,
+      "raw_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "local_name": "Venom 2",
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 0.9614
+    },
+    {
+      "kind": "ESP32_BLE",
+      "true_mac": "AA:BB:CC:13:00:01",
+      "address_type": 1,
+      "rssi": -76,
+      "raw_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "local_name": "Venom 2",
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 1.2547
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -57,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 1.4557
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -59,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 2.0878
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -59,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 2.0885
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -72,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 2.4092
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -72,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 2.411
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -61,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 3.0427
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -61,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 3.0431
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -65,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 3.3637
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -65,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 3.3642
+    },
+    {
+      "kind": "ESP32_BLE",
+      "true_mac": "AA:BB:CC:13:00:01",
+      "address_type": 1,
+      "rssi": -82,
+      "raw_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "local_name": "Venom 2",
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 3.5056
+    },
+    {
+      "kind": "ESP32_BLE",
+      "true_mac": "AA:BB:CC:13:00:01",
+      "address_type": 1,
+      "rssi": -77,
+      "raw_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "local_name": "Venom 2",
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 3.8156
+    },
+    {
+      "kind": "ESP32_BLE",
+      "true_mac": "AA:BB:CC:13:00:01",
+      "address_type": 1,
+      "rssi": -77,
+      "raw_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "local_name": "Venom 2",
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 4.1239
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -60,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 4.3155
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -60,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 4.3159
+    },
+    {
+      "kind": "ESP32_BLE",
+      "true_mac": "AA:BB:CC:13:00:01",
+      "address_type": 1,
+      "rssi": -75,
+      "raw_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "local_name": "Venom 2",
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 4.5701
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -61,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 5.2663
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -61,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 5.2669
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -55,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 5.5885
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -56,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 5.5893
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -59,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 6.5444
+    },
+    {
+      "kind": "MAC_BLE",
+      "addr": "AA:BB:CC:13:00:01",
+      "name": "Venom 2",
+      "rssi": -59,
+      "uuids": [
+        "0000180a-0000-1000-8000-00805f9b34fb"
+      ],
+      "mfg": {
+        "0x08BA": "0d010013ccbbaa"
+      },
+      "venom_model": "venom_2",
+      "model_number": 13,
+      "submodel": null,
+      "t": 6.545
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 97.4167,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 0.7717
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 97.7373,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 1.0923
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 97.7381,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 4,
+      "ad_hex": "",
+      "t": 1.0931
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 98.0588,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 1.4138
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 98.3779,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 1.7329
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 98.6989,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 2.0539
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 99.0189,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 2.3739
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 99.0197,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 4,
+      "ad_hex": "",
+      "t": 2.3747
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 99.3389,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 2.6939
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 99.6522,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 3.0072
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 99.9742,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 3.3292
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 100.2883,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 3.6433
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 100.6038,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 3.9588
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 100.9263,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 4.2813
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 101.2398,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 4.5948
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 101.5581,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 4.9131
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 101.8763,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 5.2312
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 101.8771,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 4,
+      "ad_hex": "",
+      "t": 5.2321
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 102.1985,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 5.5535
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 102.8335,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 6.1885
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 103.1555,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 6.5105
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 103.4713,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 6.8262
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 103.7914,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 7.1464
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 104.1121,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 0,
+      "ad_hex": "02010603030a180affba080d010013ccbbaa080956656e6f6d2032",
+      "t": 7.4671
+    },
+    {
+      "kind": "CH37_PDU",
+      "rel_s": 104.1129,
+      "addr": "AA:BB:CC:13:00:01",
+      "pdu_type": 4,
+      "ad_hex": "",
+      "t": 7.4679
+    }
+  ]
+}

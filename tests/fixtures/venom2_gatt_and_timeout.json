@@ -1,0 +1,301 @@
+{
+  "description": "GATT service and characteristic table on retail Venom 2 Back (FW 1.9.6), initial reads (including b8690002 = 70.6 F), and 3.367s connection timeout when 0xFEE2 is omitted.",
+  "captured_date": "2026-12-26",
+  "address": "AA:BB:CC:13:00:01",
+  "records": [
+    {
+      "kind": "GATT_SERVICE",
+      "service_uuid": "b8690000-e392-4446-8ee4-ebdacad66d4d",
+      "handle": 11,
+      "characteristics": [
+        {
+          "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+          "handle": 12,
+          "properties": [
+            "notify",
+            "read",
+            "write"
+          ],
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 14
+            }
+          ]
+        },
+        {
+          "char_uuid": "b8690007-e392-4446-8ee4-ebdacad66d4d",
+          "handle": 15,
+          "properties": [
+            "notify",
+            "read",
+            "write"
+          ],
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 17
+            }
+          ]
+        },
+        {
+          "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+          "handle": 18,
+          "properties": [
+            "notify",
+            "read",
+            "write"
+          ],
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 20
+            }
+          ]
+        },
+        {
+          "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+          "handle": 21,
+          "properties": [
+            "notify",
+            "read",
+            "write"
+          ],
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 23
+            }
+          ]
+        },
+        {
+          "char_uuid": "b8690003-e392-4446-8ee4-ebdacad66d4d",
+          "handle": 24,
+          "properties": [
+            "notify",
+            "read"
+          ],
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 26
+            }
+          ]
+        },
+        {
+          "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+          "handle": 27,
+          "properties": [
+            "notify",
+            "read"
+          ],
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 29
+            }
+          ]
+        },
+        {
+          "char_uuid": "b8690006-e392-4446-8ee4-ebdacad66d4d",
+          "handle": 30,
+          "properties": [
+            "notify",
+            "read"
+          ],
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 32
+            }
+          ]
+        },
+        {
+          "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+          "handle": 33,
+          "properties": [
+            "notify",
+            "read",
+            "write"
+          ],
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 35
+            }
+          ]
+        }
+      ],
+      "t": 0.0
+    },
+    {
+      "kind": "GATT_SERVICE",
+      "service_uuid": "0000180a-0000-1000-8000-00805f9b34fb",
+      "handle": 36,
+      "characteristics": [
+        {
+          "char_uuid": "00002a26-0000-1000-8000-00805f9b34fb",
+          "handle": 37,
+          "properties": [
+            "read"
+          ],
+          "descriptors": []
+        }
+      ],
+      "t": 0.0003
+    },
+    {
+      "kind": "GATT_SERVICE",
+      "service_uuid": "0000fee0-0000-1000-8000-00805f9b34fb",
+      "handle": 39,
+      "characteristics": [
+        {
+          "char_uuid": "0000fee2-0000-1000-8000-00805f9b34fb",
+          "handle": 40,
+          "properties": [
+            "notify",
+            "write"
+          ],
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 42
+            }
+          ]
+        },
+        {
+          "char_uuid": "0000fee1-0000-1000-8000-00805f9b34fb",
+          "handle": 43,
+          "properties": [
+            "notify",
+            "read",
+            "write"
+          ],
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 45
+            }
+          ]
+        }
+      ],
+      "t": 0.0004
+    },
+    {
+      "kind": "GATT_SERVICE",
+      "service_uuid": "0000180f-0000-1000-8000-00805f9b34fb",
+      "handle": 46,
+      "characteristics": [
+        {
+          "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+          "handle": 47,
+          "properties": [
+            "notify",
+            "read"
+          ],
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 49
+            }
+          ]
+        }
+      ],
+      "t": 0.0005
+    },
+    {
+      "kind": "GATT_READ_NO_AUTH",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "handle": 12,
+      "hex": "00",
+      "t": 0.0588
+    },
+    {
+      "kind": "GATT_READ_NO_AUTH",
+      "char_uuid": "b8690007-e392-4446-8ee4-ebdacad66d4d",
+      "handle": 15,
+      "hex": "00",
+      "t": 0.119
+    },
+    {
+      "kind": "GATT_READ_NO_AUTH",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "handle": 18,
+      "hex": "8403",
+      "t": 0.1789
+    },
+    {
+      "kind": "GATT_READ_NO_AUTH",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "handle": 21,
+      "hex": "00",
+      "t": 0.2511
+    },
+    {
+      "kind": "GATT_READ_NO_AUTH",
+      "char_uuid": "b8690003-e392-4446-8ee4-ebdacad66d4d",
+      "handle": 24,
+      "hex": "0000",
+      "t": 0.2986
+    },
+    {
+      "kind": "GATT_READ_NO_AUTH",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "handle": 27,
+      "hex": "c202",
+      "t": 0.3589
+    },
+    {
+      "kind": "GATT_READ_NO_AUTH",
+      "char_uuid": "b8690006-e392-4446-8ee4-ebdacad66d4d",
+      "handle": 30,
+      "hex": "00",
+      "t": 0.4186
+    },
+    {
+      "kind": "GATT_READ_NO_AUTH",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "handle": 33,
+      "hex": "01",
+      "t": 0.4789
+    },
+    {
+      "kind": "GATT_READ_NO_AUTH",
+      "char_uuid": "00002a26-0000-1000-8000-00805f9b34fb",
+      "handle": 37,
+      "hex": "312e392e36",
+      "t": 0.539
+    },
+    {
+      "kind": "GATT_READ_NO_AUTH",
+      "char_uuid": "0000fee1-0000-1000-8000-00805f9b34fb",
+      "handle": 43,
+      "hex": "0000000000000001",
+      "t": 0.599
+    },
+    {
+      "kind": "GATT_READ_NO_AUTH",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "handle": 47,
+      "hex": "64",
+      "t": 0.659
+    },
+    {
+      "kind": "GATT_NOTIFY_NO_AUTH",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c202",
+      "t": 1.3199
+    },
+    {
+      "kind": "GATT_NOTIFY_NO_AUTH",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c202",
+      "t": 2.3094
+    },
+    {
+      "kind": "HOLD_RESULT",
+      "disconnected_after_s": 3.367,
+      "still_connected_without_fee2": false
+    }
+  ]
+}

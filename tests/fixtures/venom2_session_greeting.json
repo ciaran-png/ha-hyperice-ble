@@ -1,0 +1,214 @@
+{
+  "description": "Local 16-byte 0xFEE2 greeting holding connection open 12.672s with 1 Hz b8690002 room-temperature notifications, plus post-disconnect state check (RUNNING, 113.0 F / 45.0 C) and local stop.",
+  "captured_date": "2026-12-26",
+  "address": "AA:BB:CC:13:00:01",
+  "records": [
+    {
+      "kind": "GREETING_WRITE_OK",
+      "t": 0.0
+    },
+    {
+      "kind": "NOTIFY",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c102",
+      "t": 1.3517
+    },
+    {
+      "kind": "NOTIFY",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c102",
+      "t": 2.3405
+    },
+    {
+      "kind": "NOTIFY",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c102",
+      "t": 3.3604
+    },
+    {
+      "kind": "NOTIFY",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c102",
+      "t": 4.3502
+    },
+    {
+      "kind": "NOTIFY",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c102",
+      "t": 5.3707
+    },
+    {
+      "kind": "NOTIFY",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c102",
+      "t": 6.3604
+    },
+    {
+      "kind": "NOTIFY",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c102",
+      "t": 7.3803
+    },
+    {
+      "kind": "NOTIFY",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c102",
+      "t": 8.4009
+    },
+    {
+      "kind": "NOTIFY",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c102",
+      "t": 9.3904
+    },
+    {
+      "kind": "NOTIFY",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c002",
+      "t": 10.4105
+    },
+    {
+      "kind": "NOTIFY",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c002",
+      "t": 11.4009
+    },
+    {
+      "kind": "NOTIFY",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "c102",
+      "t": 12.4207
+    },
+    {
+      "kind": "HOLD_RESULT",
+      "held_seconds": 12.672,
+      "greeting_succeeded": true
+    },
+    {
+      "kind": "POST_DROP_READ",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "02",
+      "t": 381.7849
+    },
+    {
+      "kind": "POST_DROP_READ",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "54",
+      "t": 381.845
+    },
+    {
+      "kind": "POST_DROP_READ",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "ef02",
+      "t": 381.9047
+    },
+    {
+      "kind": "POST_DROP_READ",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "t": 381.9652
+    },
+    {
+      "kind": "POST_DROP_READ",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "t": 382.0255
+    },
+    {
+      "kind": "POST_DROP_READ",
+      "char_uuid": "b8690007-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "t": 382.0859
+    },
+    {
+      "kind": "POST_DROP_READ",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6a04",
+      "t": 382.1463
+    },
+    {
+      "kind": "POST_DROP_READ",
+      "char_uuid": "b8690003-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "1900",
+      "t": 382.2361
+    },
+    {
+      "kind": "POST_DROP_READ",
+      "char_uuid": "b8690006-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "t": 382.2951
+    },
+    {
+      "kind": "STANDALONE_WRITE",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "t": 382.3847
+    },
+    {
+      "kind": "STANDALONE_WRITE",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "t": 382.4445
+    },
+    {
+      "kind": "STANDALONE_WRITE",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "t": 382.5049
+    },
+    {
+      "kind": "AFTER_STOP_READ",
+      "char_uuid": "b8690005-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "01",
+      "t": 383.5565
+    },
+    {
+      "kind": "AFTER_STOP_READ",
+      "char_uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": "57",
+      "t": 383.6157
+    },
+    {
+      "kind": "AFTER_STOP_READ",
+      "char_uuid": "b8690004-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "ee02",
+      "t": 383.677
+    },
+    {
+      "kind": "AFTER_STOP_READ",
+      "char_uuid": "b8690001-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "t": 383.735
+    },
+    {
+      "kind": "AFTER_STOP_READ",
+      "char_uuid": "b869000a-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "t": 383.8079
+    },
+    {
+      "kind": "AFTER_STOP_READ",
+      "char_uuid": "b8690007-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "t": 383.8545
+    },
+    {
+      "kind": "AFTER_STOP_READ",
+      "char_uuid": "b8690002-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "6904",
+      "t": 383.9145
+    },
+    {
+      "kind": "AFTER_STOP_READ",
+      "char_uuid": "b8690003-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "1900",
+      "t": 383.9748
+    },
+    {
+      "kind": "AFTER_STOP_READ",
+      "char_uuid": "b8690006-e392-4446-8ee4-ebdacad66d4d",
+      "hex": "00",
+      "t": 384.0351
+    }
+  ]
+}

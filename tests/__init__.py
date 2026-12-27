@@ -1,0 +1,9 @@
+"""Shared placeholder constants for Hyperice BLE tests."""
+
+WRAP_ADDRESS = "AA:BB:CC:13:00:01"
+WRAP_ADDRESS_2 = "AA:BB:CC:13:00:02"
+WRAP_SUFFIX = "CCBBAA"
+WRAP_SUFFIX_2 = "CCBBAA"
+WRAP_NAME = "Venom 2"
+WRAP_TITLE = "Venom 2 (CCBBAA)"
+SAMPLE_GREETING = "1020304050607001aabbccddeeff0011"

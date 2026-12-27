@@ -1,0 +1,215 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "description": "Choose the Hyperice wrap to set up. Only wraps that are powered on and advertising within Bluetooth range are listed, strongest signal first.",
+        "data": {
+          "address": "Wrap"
+        },
+        "data_description": {
+          "address": "The model, its 6-character identifier, its signal strength, and its Bluetooth address."
+        }
+      },
+      "wrap": {
+        "description": "How should Home Assistant connect to {name}?\n\nSignal strength: {rssi} dBm\nReceived by: {scanner}\nBluetooth address: {address}\n\nA wrap accepts one Bluetooth connection at a time, and stops advertising while charging or after about nine minutes idle.",
+        "data": {
+          "mode": "Mode"
+        },
+        "data_description": {
+          "mode": "Read-only: Home Assistant briefly connects every 30 seconds while the wrap is on, reads battery, wrap temperature, session state, heat, vibration, and remaining time, and writes nothing to the wrap. Local control: Home Assistant writes your wrap's 16-byte session greeting on connect, keeps live notifications open, and adds heat, vibration, duration, start, pause, and stop controls."
+        }
+      },
+      "control": {
+        "description": "Enter the 16-byte session greeting for {name}.",
+        "data": {
+          "session_greeting": "Session greeting (32 hex characters)"
+        },
+        "data_description": {
+          "session_greeting": "The 16-byte (32 hexadecimal character) value written to characteristic 0xFEE2 when your phone first connected to this wrap in the Hyperice app. See the README for how to copy it from an Android Bluetooth HCI log or PacketLogger."
+        }
+      }
+    },
+    "error": {
+      "invalid_greeting": "Enter 32 hexadecimal characters (16 bytes)"
+    },
+    "abort": {
+      "already_configured": "Device is already configured",
+      "already_in_progress": "Configuration flow is already in progress",
+      "no_devices_found": "No Hyperice Venom 2 wraps were found within Bluetooth range",
+      "not_supported": "Device not supported"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "mode": "Mode"
+        },
+        "data_description": {
+          "mode": "Read-only: Home Assistant briefly connects every 30 seconds while the wrap is on, reads battery, wrap temperature, session state, heat, vibration, and remaining time, and writes nothing to the wrap. Local control: Home Assistant writes your wrap's 16-byte session greeting on connect, keeps live notifications open, and adds heat, vibration, duration, start, pause, and stop controls."
+        }
+      },
+      "control": {
+        "data": {
+          "session_greeting": "Session greeting (32 hex characters)"
+        },
+        "data_description": {
+          "session_greeting": "The 16-byte (32 hexadecimal character) value written to characteristic 0xFEE2 when your phone first connected to this wrap in the Hyperice app. See the README for how to copy it from an Android Bluetooth HCI log or PacketLogger."
+        }
+      }
+    },
+    "error": {
+      "invalid_greeting": "Enter 32 hexadecimal characters (16 bytes)"
+    }
+  },
+  "selector": {
+    "mode": {
+      "options": {
+        "read_only": "Read-only (no session greeting needed)",
+        "control": "Local control (heat, vibration, duration, start and stop)"
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "heating": {
+        "name": "Heating"
+      }
+    },
+    "button": {
+      "pause_session": {
+        "name": "Pause session"
+      },
+      "start_session": {
+        "name": "Start session"
+      },
+      "stop_session": {
+        "name": "Stop session"
+      }
+    },
+    "number": {
+      "duration": {
+        "name": "Session duration"
+      }
+    },
+    "select": {
+      "heat": {
+        "name": "Heat level",
+        "state": {
+          "high": "High (55 °C)",
+          "low": "Low (45 °C)",
+          "medium": "Medium (50 °C)",
+          "off": "Off"
+        }
+      },
+      "vibration": {
+        "name": "Vibration pattern",
+        "state": {
+          "intermittent": "Intermittent",
+          "off": "Off",
+          "pattern": "Pattern",
+          "steady": "Steady"
+        }
+      }
+    },
+    "sensor": {
+      "fault": {
+        "name": "Fault",
+        "state": {
+          "low_battery": "Low battery",
+          "none": "None",
+          "sensor_not_changing": "Temperature sensor not changing",
+          "sensor_out_of_bounds": "Temperature sensor out of bounds",
+          "unknown_fault": "Unknown fault"
+        }
+      },
+      "heat_setting": {
+        "name": "Heat setting",
+        "state": {
+          "high": "High (55 °C)",
+          "low": "Low (45 °C)",
+          "medium": "Medium (50 °C)",
+          "off": "Off"
+        }
+      },
+      "last_sync": {
+        "name": "Last sync"
+      },
+      "remaining_time": {
+        "name": "Remaining time"
+      },
+      "session_state": {
+        "name": "Session state",
+        "state": {
+          "charging": "Charging",
+          "idle": "Idle",
+          "initializing": "Initializing",
+          "running": "Running"
+        }
+      },
+      "target_temperature": {
+        "name": "Target temperature"
+      },
+      "vibration_setting": {
+        "name": "Vibration setting",
+        "state": {
+          "intermittent": "Intermittent",
+          "off": "Off",
+          "pattern": "Pattern",
+          "steady": "Steady"
+        }
+      },
+      "wrap_temperature": {
+        "name": "Wrap temperature"
+      }
+    }
+  },
+  "issues": {
+    "greeting_rejected": {
+      "title": "{name} closed the session after receiving the greeting",
+      "description": "{name} disconnected within four seconds of receiving the configured 16-byte session greeting on characteristic 0xFEE2.\n\nCheck that the 32 hexadecimal characters under Configure belong to this specific wrap's Bluetooth address rather than another device. Home Assistant retries every five minutes."
+    }
+  },
+  "exceptions": {
+    "command_failed": {
+      "message": "The wrap did not accept the command: {error}"
+    },
+    "control_mode_required": {
+      "message": "Switch the wrap to local control mode under Configure before sending commands."
+    },
+    "device_not_found": {
+      "message": "That device is not a Hyperice wrap set up in Home Assistant."
+    },
+    "heat_or_vibration_required": {
+      "message": "Choose a heat level or a vibration pattern before starting a session."
+    },
+    "not_connected": {
+      "message": "The wrap is not connected. Press its power button so the blue light blinks."
+    }
+  },
+  "services": {
+    "start_routine": {
+      "name": "Start routine",
+      "description": "Sets duration, heat level, and vibration pattern on a Hyperice Venom 2 wrap and starts the session.",
+      "fields": {
+        "device_id": {
+          "name": "Wrap",
+          "description": "The Hyperice Venom 2 wrap to run."
+        },
+        "heat": {
+          "name": "Heat level",
+          "description": "Target heat level (off, low 45 °C, medium 50 °C, or high 55 °C)."
+        },
+        "vibration": {
+          "name": "Vibration pattern",
+          "description": "Vibration pattern (off, steady, intermittent, or pattern)."
+        },
+        "duration_minutes": {
+          "name": "Duration",
+          "description": "Session length from 5 to 30 minutes in 5-minute steps."
+        }
+      }
+    }
+  }
+}
