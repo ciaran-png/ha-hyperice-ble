@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0, 2026-12-26
+
+- **One-time Hyperice sign-in at setup (`hyperice_account.py`):** replaces manual Bluetooth packet-log inspection with a built-in setup menu offering direct Hyperice email/password sign-in, browser PKCE sign-in for Google, Apple, or two-factor accounts, pasting an existing 32-character greeting, or zero-login read-only mode. Email, password, OAuth tokens, and the model key are discarded immediately after computing the wrap's 16-byte `0xFEE2` greeting and logging out; all operation afterward stays on local Bluetooth.
+- **Live physical button-press confirmation (`verify.py`):** before enabling local heating/vibration controls (and optionally in read-only mode), Home Assistant connects over Bluetooth and waits up to 30 seconds for a physical press of the pod's vibration (wavy) or heat button, verifying both physical possession of the wrap and greeting acceptance while restoring the prior idle LED state afterward.
+
 ## 0.1.0, 2026-12-26
 
 First release.

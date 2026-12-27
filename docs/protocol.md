@@ -44,7 +44,7 @@ The wrap uses unencrypted `Security Mode 1, Level 1` (no OS pairing or bonding) 
 ## Session greeting (`0xFEE2`) and `3.37 s` timeout
 
 - Right after connecting, all readable characteristics can be read for **`~3.37 seconds`** (`3.367 s` measured in `venom2_gatt_and_timeout.json`). Read-only mode reads the state within `~1.5 s` and disconnects cleanly without writing anything.
-- To hold a persistent notification and control session open past `3.37 s`, the client writes a **16-byte session greeting** (`ATT_WRITE_REQ`, Write With Response) to `0000fee2-0000-1000-8000-00805f9b34fb`. Because the 8-byte prefix is chosen by the client rather than requested by the wrap, the 16-byte greeting recorded from the owner's initial phone connection remains valid across subsequent local sessions (`venom2_session_greeting.json`).
+- To hold a persistent notification and control session open past `3.37 s`, the client writes a **16-byte session greeting** (`ATT_WRITE_REQ`, Write With Response) to `0000fee2-0000-1000-8000-00805f9b34fb`. Because the 8-byte prefix is chosen by the client rather than requested by the wrap, a 16-byte greeting computed once during setup (from the owner's one-time Hyperice sign-in or pasted by the owner) remains valid across subsequent local sessions (`venom2_session_greeting.json`).
 
 ## Mid-session connection loss
 

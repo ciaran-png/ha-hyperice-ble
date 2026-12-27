@@ -17,20 +17,18 @@ from custom_components.hyperice_ble import PLATFORMS, START_ROUTINE_SCHEMA
 from custom_components.hyperice_ble.binary_sensor import BINARY_SENSORS
 from custom_components.hyperice_ble.button import BUTTONS
 from custom_components.hyperice_ble.config_flow import (
-    MODE_SELECTOR,
-    _control_schema,
-    _mode_schema,
+    _browser_schema,
+    _login_schema,
+    _offline_schema,
 )
 from custom_components.hyperice_ble.const import (
     ATTR_DURATION_MINUTES,
     ATTR_HEAT,
     ATTR_VIBRATION,
-    CONF_MODE,
-    CONF_SESSION_GREETING,
-    DEFAULT_MODE,
+    CONF_OFFLINE_INPUT,
+    CONF_REDIRECT_URL,
     DOMAIN,
     SERVICE_START_ROUTINE,
-    Mode,
 )
 from custom_components.hyperice_ble.number import NUMBERS
 from custom_components.hyperice_ble.select import SELECTS
@@ -38,7 +36,13 @@ from custom_components.hyperice_ble.sensor import SENSORS
 import homeassistant
 from homeassistant.components.bluetooth.match import ble_device_matches
 from homeassistant.components.sensor import SensorDeviceClass
-from homeassistant.const import ATTR_DEVICE_ID, CONF_ADDRESS, __version__ as HA_VERSION
+from homeassistant.const import (
+    ATTR_DEVICE_ID,
+    CONF_ADDRESS,
+    CONF_PASSWORD,
+    CONF_USERNAME,
+    __version__ as HA_VERSION,
+)
 from homeassistant.helpers.entity import EntityDescription
 
 from .common import make_service_info
@@ -225,7 +229,6 @@ def test_strings_match_english_translation_and_sections() -> None:
     assert set(STRINGS) == {
         "config",
         "options",
-        "selector",
         "entity",
         "issues",
         "exceptions",
@@ -252,8 +255,6 @@ def test_enum_and_select_state_translations() -> None:
     for sel in SELECTS:
         states = STRINGS["entity"]["select"][sel.key]["state"]
         assert set(states) == set(sel.options or ())
-    assert set(STRINGS["selector"]["mode"]["options"]) == {m.value for m in Mode}
-    assert MODE_SELECTOR.config["translation_key"] == "mode"
 
 
 def test_icons_valid_and_state_icons_do_not_repeat_default() -> None:
@@ -293,9 +294,15 @@ def test_services_schema_and_translations() -> None:
 
 
 def test_config_flow_schemas_match_strings() -> None:
-    assert {str(k.schema) for k in _mode_schema(DEFAULT_MODE).schema} == {CONF_MODE}
-    assert {str(k.schema) for k in _control_schema().schema} == {CONF_SESSION_GREETING}
+    assert {str(k.schema) for k in _login_schema().schema} == {
+        CONF_USERNAME,
+        CONF_PASSWORD,
+    }
+    assert {str(k.schema) for k in _browser_schema().schema} == {CONF_REDIRECT_URL}
+    assert {str(k.schema) for k in _offline_schema().schema} == {CONF_OFFLINE_INPUT}
     assert set(STRINGS["config"]["step"]["user"]["data"]) == {CONF_ADDRESS}
+    assert "press_wrap_button" in STRINGS["config"]["progress"]
+    assert "press_wrap_button" in STRINGS["options"]["progress"]
 
 
 def test_manifest_and_hacs_conformance() -> None:
@@ -336,13 +343,13 @@ def test_readme_screenshots_exist_in_light_and_dark_pairs() -> None:
     local = sorted(
         {img for img in images if not img.startswith(("http://", "https://"))}
     )
-    assert len(local) == 12
+    assert len(local) == 14
     assert local == sorted(
         f"docs/images/{p.name}" for p in (REPO / "docs" / "images").iterdir()
     )
     light = {img for img in local if img.endswith("-light.png")}
     dark = {img for img in local if img.endswith("-dark.png")}
-    assert len(light) == len(dark) == 6
+    assert len(light) == len(dark) == 7
     assert {img.replace("-light.png", "-dark.png") for img in light} == dark
     tags = re.findall(r"<img\b[^>]*>", README)
     assert tags and all(re.search(r'\balt="[^"]+"', tag) for tag in tags)

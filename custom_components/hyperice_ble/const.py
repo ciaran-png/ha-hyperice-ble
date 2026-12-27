@@ -8,6 +8,8 @@ MODEL_VENOM_2_NAME = "Venom 2"
 
 CONF_DISPLAY_SUFFIX = "display_suffix"
 CONF_MODE = "mode"
+CONF_OFFLINE_INPUT = "offline_input"
+CONF_REDIRECT_URL = "redirect_url"
 CONF_SESSION_GREETING = "session_greeting"
 
 SERVICE_START_ROUTINE = "start_routine"

@@ -21,8 +21,10 @@ from custom_components.hyperice_ble.protocol import (
     build_vibration_write,
     check_allowed_write,
     classify_advertisement,
+    compute_session_greeting,
     decode_characteristic,
     parse_greeting_hex,
+    parse_model_key_string,
     parse_raw_advertisement,
 )
 from custom_components.hyperice_ble.protocol.const import (
@@ -102,8 +104,15 @@ def test_parse_greeting_hex_validation() -> None:
         with pytest.raises(ValueError):
             parse_greeting_hex(invalid)
 
-    with pytest.raises(CommandNotAllowedError):
+    with pytest.raises(ValueError):
         parse_greeting_hex((FIRMWARE_UPDATE_MODE_BYTES * 4).hex())
+
+    csv_key = ", ".join(f"0x{i:02x}" for i in range(16))
+    key_bytes = parse_model_key_string(csv_key)
+    assert key_bytes == bytes(range(16))
+    assert parse_model_key_string(f"key:{bytes(range(16)).hex()}") == key_bytes
+    g1 = compute_session_greeting(WRAP_ADDRESS, key_bytes, prefix=b"\x01" * 8)
+    assert len(g1) == 16 and g1[:8] == b"\x01" * 8
 
 
 def test_command_builders_and_safety_guards() -> None:

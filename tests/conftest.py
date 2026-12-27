@@ -55,6 +55,10 @@ def network() -> Generator[SimNetwork]:
             "custom_components.hyperice_ble.coordinator.establish_connection",
             simulated.establish_connection,
         ),
+        patch(
+            "custom_components.hyperice_ble.verify.establish_connection",
+            simulated.establish_connection,
+        ),
         patch("custom_components.hyperice_ble.coordinator.RECONNECT_MIN", 0.01),
         patch("custom_components.hyperice_ble.coordinator.RECONNECT_MAX", 0.05),
         patch(

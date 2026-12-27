@@ -12,26 +12,86 @@
         }
       },
       "wrap": {
-        "description": "How should Home Assistant connect to {name}?\n\nSignal strength: {rssi} dBm\nReceived by: {scanner}\nBluetooth address: {address}\n\nA wrap accepts one Bluetooth connection at a time, and stops advertising while charging or after about nine minutes idle.",
-        "data": {
-          "mode": "Mode"
+        "description": "How should Home Assistant set up {name}?\n\nSignal strength: {rssi} dBm\nReceived by: {scanner}\nBluetooth address: {address}\n\nA wrap accepts one Bluetooth connection at a time, and stops advertising while charging or after about nine minutes idle.",
+        "menu_options": {
+          "hyperice_login": "Sign in to Hyperice once (local control)",
+          "hyperice_browser": "Sign in with a browser link (Google, Apple, or two-factor)",
+          "offline_key": "Paste a greeting you already have",
+          "read_only_menu": "Read-only (no sign-in needed)"
         },
-        "data_description": {
-          "mode": "Read-only: Home Assistant briefly connects every 30 seconds while the wrap is on, reads battery, wrap temperature, session state, heat, vibration, and remaining time, and writes nothing to the wrap. Local control: Home Assistant writes your wrap's 16-byte session greeting on connect, keeps live notifications open, and adds heat, vibration, duration, start, pause, and stop controls."
+        "menu_option_descriptions": {
+          "hyperice_login": "Fetch your wrap's Bluetooth greeting once, immediately forget your password and session, then confirm by pressing a button on the wrap.",
+          "hyperice_browser": "Open Hyperice's sign-in page in your browser and paste the redirect link if your account uses Google, Apple, or two-factor sign-in.",
+          "offline_key": "Use a 32-character greeting you already saved, then confirm by pressing a button on the wrap.",
+          "read_only_menu": "Read wrap temperature, battery, remaining time, and session state over Bluetooth without sending any commands."
         }
       },
-      "control": {
-        "description": "Enter the 16-byte session greeting for {name}.",
+      "hyperice_login": {
+        "title": "Sign in to Hyperice once",
+        "description": "Home Assistant signs in once to compute the 16-byte Bluetooth greeting for {name}, then logs out and discards your email, password, and account tokens. All communication afterward stays on local Bluetooth.",
         "data": {
-          "session_greeting": "Session greeting (32 hex characters)"
-        },
-        "data_description": {
-          "session_greeting": "The 16-byte (32 hexadecimal character) value written to characteristic 0xFEE2 when your phone first connected to this wrap in the Hyperice app. See the README for how to copy it from an Android Bluetooth HCI log or PacketLogger."
+          "username": "Email",
+          "password": "Password"
+        }
+      },
+      "hyperice_browser": {
+        "title": "Sign in with a browser link",
+        "description": "1. Open the [Hyperice sign-in page]({auth_url}) in a browser tab and sign in.\n2. When the browser redirects to `com.okta.hyperice:/login?code=...` (shown in the address bar or browser developer tools Network tab), copy that URL and paste it below for {name}.",
+        "data": {
+          "redirect_url": "Redirect URL or authorization code"
+        }
+      },
+      "offline_key": {
+        "title": "Paste a saved greeting",
+        "description": "Enter the 32-character hexadecimal Bluetooth greeting for {name}. Zero network requests are made.",
+        "data": {
+          "offline_input": "Session greeting"
+        }
+      },
+      "read_only_menu": {
+        "title": "Read-only setup",
+        "description": "Confirm that {name} is the wrap in your hands before adding it?",
+        "menu_options": {
+          "verify": "Check that it is yours first (press a button on the wrap)",
+          "finish": "Add in read-only mode now"
+        }
+      },
+      "greeting_failed": {
+        "title": "Greeting was not accepted",
+        "description": "{name} closed the Bluetooth connection within four seconds of receiving the greeting. Make sure the wrap is awake and unplugged from its charger, or choose another setup option.",
+        "menu_options": {
+          "wrap": "Choose another sign-in or key",
+          "finish_read_only": "Add in read-only mode instead"
+        }
+      },
+      "verify_failed_control": {
+        "title": "No button press detected",
+        "description": "{name} did not report a Heat or Vibration button press within {seconds} seconds. Local heating and vibration controls require confirming the wrap in your hands first.",
+        "menu_options": {
+          "verify": "Try again (make sure the blue light is blinking, then press a button)",
+          "finish_read_only": "Add in read-only mode instead"
+        }
+      },
+      "verify_failed_read_only": {
+        "title": "No button press detected",
+        "description": "{name} did not report a Heat or Vibration button press within {seconds} seconds.",
+        "menu_options": {
+          "verify": "Try again",
+          "finish": "Add in read-only mode anyway"
         }
       }
     },
+    "progress": {
+      "press_wrap_button": "Press the **vibration (wavy)** button or the **heat** button once on **{name}** now (within {seconds} seconds).\n\nTapping either button while idle lights an LED without starting heat, and Home Assistant resets it right after confirming."
+    },
     "error": {
-      "invalid_greeting": "Enter 32 hexadecimal characters (16 bytes)"
+      "cannot_reach_hyperice": "Could not reach Hyperice sign-in servers. Check internet access or use offline setup.",
+      "hyperice_changed": "Unexpected response from Hyperice sign-in. Try browser link or offline setup.",
+      "invalid_auth": "Invalid email, password, or expired authorization code.",
+      "invalid_offline_key": "Enter a 32-character hexadecimal greeting (16 bytes).",
+      "invalid_redirect": "Paste the full com.okta.hyperice:/login?code=... URL.",
+      "no_model_key": "Hyperice did not return a Venom 2 key for this account.",
+      "rate_limited": "Too many sign-in attempts. Wait a minute and try again."
     },
     "abort": {
       "already_configured": "Device is already configured",
@@ -43,32 +103,72 @@
   "options": {
     "step": {
       "init": {
-        "data": {
-          "mode": "Mode"
-        },
-        "data_description": {
-          "mode": "Read-only: Home Assistant briefly connects every 30 seconds while the wrap is on, reads battery, wrap temperature, session state, heat, vibration, and remaining time, and writes nothing to the wrap. Local control: Home Assistant writes your wrap's 16-byte session greeting on connect, keeps live notifications open, and adds heat, vibration, duration, start, pause, and stop controls."
+        "description": "How should Home Assistant connect to {name}?",
+        "menu_options": {
+          "hyperice_login": "Sign in to Hyperice once (local control)",
+          "hyperice_browser": "Sign in with a browser link (Google, Apple, or two-factor)",
+          "offline_key": "Paste a greeting you already have",
+          "finish_read_only": "Read-only mode (no commands sent)"
         }
       },
-      "control": {
+      "hyperice_login": {
+        "title": "Sign in to Hyperice once",
+        "description": "Home Assistant signs in once to compute the 16-byte Bluetooth greeting for {name}, then logs out and discards your email, password, and account tokens. All communication afterward stays on local Bluetooth.",
         "data": {
-          "session_greeting": "Session greeting (32 hex characters)"
-        },
-        "data_description": {
-          "session_greeting": "The 16-byte (32 hexadecimal character) value written to characteristic 0xFEE2 when your phone first connected to this wrap in the Hyperice app. See the README for how to copy it from an Android Bluetooth HCI log or PacketLogger."
+          "username": "Email",
+          "password": "Password"
+        }
+      },
+      "hyperice_browser": {
+        "title": "Sign in with a browser link",
+        "description": "1. Open the [Hyperice sign-in page]({auth_url}) in a browser tab and sign in.\n2. When the browser redirects to `com.okta.hyperice:/login?code=...` (shown in the address bar or browser developer tools Network tab), copy that URL and paste it below for {name}.",
+        "data": {
+          "redirect_url": "Redirect URL or authorization code"
+        }
+      },
+      "offline_key": {
+        "title": "Paste a saved greeting",
+        "description": "Enter the 32-character hexadecimal Bluetooth greeting for {name}. Zero network requests are made.",
+        "data": {
+          "offline_input": "Session greeting"
+        }
+      },
+      "greeting_failed": {
+        "title": "Greeting was not accepted",
+        "description": "{name} closed the Bluetooth connection within four seconds of receiving the greeting. Make sure the wrap is awake and unplugged from its charger, or choose another setup option.",
+        "menu_options": {
+          "init": "Choose another sign-in or key",
+          "finish_read_only": "Switch to read-only mode instead"
+        }
+      },
+      "verify_failed_control": {
+        "title": "No button press detected",
+        "description": "{name} did not report a Heat or Vibration button press within {seconds} seconds. Local heating and vibration controls require confirming the wrap in your hands first.",
+        "menu_options": {
+          "verify": "Try again (make sure the blue light is blinking, then press a button)",
+          "finish_read_only": "Switch to read-only mode instead"
+        }
+      },
+      "verify_failed_read_only": {
+        "title": "No button press detected",
+        "description": "{name} did not report a Heat or Vibration button press within {seconds} seconds.",
+        "menu_options": {
+          "verify": "Try again",
+          "finish": "Save read-only mode anyway"
         }
       }
     },
+    "progress": {
+      "press_wrap_button": "Press the **vibration (wavy)** button or the **heat** button once on **{name}** now (within {seconds} seconds).\n\nTapping either button while idle lights an LED without starting heat, and Home Assistant resets it right after confirming."
+    },
     "error": {
-      "invalid_greeting": "Enter 32 hexadecimal characters (16 bytes)"
-    }
-  },
-  "selector": {
-    "mode": {
-      "options": {
-        "read_only": "Read-only (no session greeting needed)",
-        "control": "Local control (heat, vibration, duration, start and stop)"
-      }
+      "cannot_reach_hyperice": "Could not reach Hyperice sign-in servers. Check internet access or use offline setup.",
+      "hyperice_changed": "Unexpected response from Hyperice sign-in. Try browser link or offline setup.",
+      "invalid_auth": "Invalid email, password, or expired authorization code.",
+      "invalid_offline_key": "Enter a 32-character hexadecimal greeting (16 bytes).",
+      "invalid_redirect": "Paste the full com.okta.hyperice:/login?code=... URL.",
+      "no_model_key": "Hyperice did not return a Venom 2 key for this account.",
+      "rate_limited": "Too many sign-in attempts. Wait a minute and try again."
     }
   },
   "entity": {
@@ -168,7 +268,7 @@
   "issues": {
     "greeting_rejected": {
       "title": "{name} closed the session after receiving the greeting",
-      "description": "{name} disconnected within four seconds of receiving the configured 16-byte session greeting on characteristic 0xFEE2.\n\nCheck that the 32 hexadecimal characters under Configure belong to this specific wrap's Bluetooth address rather than another device. Home Assistant retries every five minutes."
+      "description": "{name} disconnected within four seconds of receiving the saved 16-byte session greeting on characteristic 0xFEE2.\n\nOpen Configure on the integration entry to sign in once again or update the greeting. Home Assistant retries every five minutes."
     }
   },
   "exceptions": {

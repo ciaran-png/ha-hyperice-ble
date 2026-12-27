@@ -1,6 +1,9 @@
 """Advertisement classification, GATT command builders, and characteristic decoders."""
 
 from dataclasses import dataclass
+import hashlib
+import os
+import re
 import struct
 
 from .const import (
@@ -8,10 +11,13 @@ from .const import (
     ALLOWED_VENOM2_WRITE_UUIDS,
     DFU_NAME_SUFFIX,
     FIRMWARE_UPDATE_MODE_BYTES,
+    GREETING_DIGEST_INDICES,
+    GREETING_PREFIX_LENGTH,
     HEAT_TO_WIRE,
     HYPERICE_MANUFACTURER_ID,
     MAX_DURATION_SECONDS,
     MIN_DURATION_SECONDS,
+    MODEL_KEY_LENGTH,
     MODEL_VENOM_2,
     NON_USER_WRITE_UUIDS,
     SESSION_GREETING_LENGTH,
@@ -148,6 +154,63 @@ def classify_advertisement(
     return None
 
 
+def address_to_reversed_bytes(address: str) -> bytes:
+    """Convert 'AA:BB:CC:DD:EE:FF' to 6 little-endian address bytes."""
+    parts = address.strip().replace("-", ":").split(":")
+    if len(parts) != 6 or any(len(part) != 2 for part in parts):
+        raise ValueError(f"Invalid 6-byte Bluetooth address: {address!r}")
+    return bytes(int(part, 16) for part in parts)[::-1]
+
+
+def parse_model_key_string(raw_key: str) -> bytes:
+    """Parse a 16-byte model key from comma-separated 0xXX tokens or 32 hex chars."""
+    text = raw_key.strip()
+    if text.lower().startswith(("key:", "salt:")):
+        text = text.split(":", 1)[1].strip()
+    if "," in text:
+        parts = [item.strip() for item in text.split(",") if item.strip()]
+        if len(parts) != MODEL_KEY_LENGTH:
+            raise ValueError("Comma-separated model key must have 16 byte entries")
+        out = bytearray()
+        for item in parts:
+            if not re.fullmatch(r"0[xX][0-9a-fA-F]{1,2}", item):
+                raise ValueError("Malformed 0xXX byte in model key")
+            out.append(int(item, 16))
+        return bytes(out)
+    cleaned = text.replace(" ", "").replace(":", "").replace("-", "")
+    if cleaned.lower().startswith("0x"):
+        cleaned = cleaned[2:]
+    if len(cleaned) != MODEL_KEY_LENGTH * 2:
+        raise ValueError("Model key must be 16 bytes")
+    return bytes.fromhex(cleaned)
+
+
+def compute_session_greeting(
+    address: str,
+    model_key: bytes,
+    *,
+    prefix: bytes | None = None,
+) -> bytes:
+    """Build the 16-byte 0xFEE2 session greeting for a Venom 2 Bluetooth address."""
+    if len(model_key) != MODEL_KEY_LENGTH:
+        raise ValueError(f"Model key must be {MODEL_KEY_LENGTH} bytes")
+    mac_le = address_to_reversed_bytes(address)
+    chosen = os.urandom(GREETING_PREFIX_LENGTH) if prefix is None else bytes(prefix)
+    if len(chosen) != GREETING_PREFIX_LENGTH:
+        raise ValueError(f"Greeting prefix must be {GREETING_PREFIX_LENGTH} bytes")
+    # Retry random prefix in the 1-in-2^32 event firmware-update bytes appear
+    while True:
+        digest = hashlib.sha256(mac_le + chosen + model_key).digest()
+        candidate = chosen + bytes(digest[idx] for idx in GREETING_DIGEST_INDICES)
+        if FIRMWARE_UPDATE_MODE_BYTES not in candidate or prefix is not None:
+            if FIRMWARE_UPDATE_MODE_BYTES in candidate:
+                raise CommandNotAllowedError(
+                    "Greeting cannot contain firmware-update bytes"
+                )
+            return candidate
+        chosen = os.urandom(GREETING_PREFIX_LENGTH)
+
+
 def parse_greeting_hex(text: str) -> bytes:
     """Validate and decode a 16-byte (32-hex-character) 0xFEE2 session greeting."""
     cleaned = text.strip().replace(" ", "").replace(":", "").replace("-", "")
@@ -157,7 +220,7 @@ def parse_greeting_hex(text: str) -> bytes:
         raise ValueError("Greeting must be 32 hexadecimal characters (16 bytes)")
     raw = bytes.fromhex(cleaned)
     if FIRMWARE_UPDATE_MODE_BYTES in raw:
-        raise CommandNotAllowedError("Greeting cannot contain firmware-update bytes")
+        raise ValueError("Greeting cannot contain firmware-update bytes")
     return raw
 
 

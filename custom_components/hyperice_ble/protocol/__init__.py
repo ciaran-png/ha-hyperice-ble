@@ -5,6 +5,7 @@ from .commands import (
     DecodedCharacteristic,
     DiscoveredWrap,
     GattWrite,
+    address_to_reversed_bytes,
     build_duration_write,
     build_greeting_write,
     build_heat_write,
@@ -14,8 +15,10 @@ from .commands import (
     build_vibration_write,
     check_allowed_write,
     classify_advertisement,
+    compute_session_greeting,
     decode_characteristic,
     parse_greeting_hex,
+    parse_model_key_string,
     parse_raw_advertisement,
 )
 from .const import (
@@ -66,6 +69,7 @@ __all__ = [
     "SessionState",
     "VibrationChoice",
     "WireState",
+    "address_to_reversed_bytes",
     "build_duration_write",
     "build_greeting_write",
     "build_heat_write",
@@ -75,7 +79,9 @@ __all__ = [
     "build_vibration_write",
     "check_allowed_write",
     "classify_advertisement",
+    "compute_session_greeting",
     "decode_characteristic",
     "parse_greeting_hex",
+    "parse_model_key_string",
     "parse_raw_advertisement",
 ]

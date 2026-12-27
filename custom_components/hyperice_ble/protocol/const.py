@@ -27,8 +27,11 @@ UUID_SESSION_GREETING = "0000fee2-0000-1000-8000-00805f9b34fb"
 
 # 4-byte little-endian firmware-update mode trigger refused by user controls.
 FIRMWARE_UPDATE_MODE_BYTES = b"\xef\xbe\xad\xde"
+MODEL_KEY_LENGTH = 16
+GREETING_PREFIX_LENGTH = 8
 SESSION_GREETING_LENGTH = 16
 SESSION_GREETING_TIMEOUT_SECONDS = 3.37
+GREETING_DIGEST_INDICES: tuple[int, ...] = (29, 6, 14, 20, 0, 11, 28, 18)
 
 # Venom 2 primary service and characteristics (verified on retail FW 1.9.6).
 UUID_VENOM2_SERVICE = "b8690000-e392-4446-8ee4-ebdacad66d4d"

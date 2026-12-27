@@ -5,7 +5,7 @@
 [![Tests](https://github.com/ciaran-png/ha-hyperice-ble/actions/workflows/ci.yml/badge.svg)](https://github.com/ciaran-png/ha-hyperice-ble/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-Local Bluetooth integration for **Hyperice Venom 2** heat-and-vibration wraps: live wrap temperature (`0.1 °F` / `°C` precision), battery level, remaining session time, physical button updates, and optional local heat, vibration, duration, start, pause, and stop controls. Home Assistant communicates directly over Bluetooth with no Hyperice cloud connection, login, or API key.
+Local Bluetooth integration for **Hyperice Venom 2** heat-and-vibration wraps: live wrap temperature (`0.1 °F` / `°C` precision), battery level, remaining session time, physical button updates, and optional local heat, vibration, duration, start, pause, and stop controls. After setup, Home Assistant communicates directly over Bluetooth with zero cloud polling—either in zero-login **Read-only** mode, or in **Local control** mode via a one-time Hyperice sign-in (credentials and tokens are discarded immediately) plus a live physical button press on the wrap in your hands.
 
 <p align="center">
   <picture>
@@ -24,7 +24,6 @@ Local Bluetooth integration for **Hyperice Venom 2** heat-and-vibration wraps: l
 - [Requirements](#requirements)
 - [Installation](#installation)
 - [Setup](#setup)
-- [Getting your 16-byte session greeting](#getting-your-16-byte-session-greeting)
 - [Entities](#entities)
 - [Actions](#actions)
 - [Example automations](#example-automations)
@@ -38,19 +37,19 @@ Local Bluetooth integration for **Hyperice Venom 2** heat-and-vibration wraps: l
 
 ## Two ways to use a wrap
 
-You choose a mode when adding the wrap, and can switch modes anytime under **Configure**.
+You choose how to set up the wrap when adding it, and can switch modes anytime under **Configure**.
 
-| | Read-only mode (default) | Local control mode |
+| | Read-only mode | Local control mode |
 | --- | --- | --- |
-| **For** | Monitoring temperature, battery, and session state with zero setup keys | Controlling heat, vibration, duration, start, pause, and stop from Home Assistant |
-| **How** | Connects briefly every 30 seconds while the wrap is powered on, reads all sensors inside the `3.37 s` open window, and disconnects | Writes your wrap's 16-byte `0xFEE2` session greeting on connect and keeps live notifications open while the wrap is on |
-| **You need** | Nothing beyond Bluetooth range | Your wrap's 32-character hex session greeting (copied once from a phone Bluetooth log) |
+| **For** | Monitoring temperature, battery, and session state with no account sign-in | Controlling heat, vibration, duration, start, pause, and stop from Home Assistant |
+| **How** | Connects briefly every 30 seconds while the wrap is powered on, reads all sensors inside the `3.37 s` open window, and disconnects | Writes your wrap's 16-byte `0xFEE2` greeting on connect and keeps live notifications open while the wrap is on |
+| **Setup** | Optional button-press check on the wrap, or add immediately | Sign in to Hyperice once (email/password or browser SSO link for Google/Apple/2FA—password, tokens, and model key are discarded immediately) or paste an existing 32-character greeting, then press the vibration or heat button on the wrap to confirm it is yours |
 | **You get** | Live wrap temperature, target temperature, battery, remaining time, session state, heat setting, vibration setting, fault, connectivity | Live `1 Hz` wrap temperature and countdown, physical button updates within `~250 ms`, plus Heat, Vibration, Duration, Start, Pause, Stop, and `hyperice_ble.start_routine` |
 | **Sent to the wrap** | Nothing (zero writes) | Session greeting (`0xFEE2`) and user heat, vibration, duration, and state writes |
 
 ## How well is it tested?
 
-All hardware results below come from one retail **Hyperice Venom 2 Back** (Model `22000 001-00`, firmware `1.9.6`), recorded on `2026-12-26` and replayed in the automated test suite (`tests/fixtures/`).
+All Bluetooth hardware results below come from one retail **Hyperice Venom 2 Back** (Model `22000 001-00`, firmware `1.9.6`), recorded on `2026-12-26` and replayed in the automated test suite (`tests/fixtures/`).
 
 **Verified on hardware (Venom 2 Back, firmware `1.9.6`)**
 
@@ -61,13 +60,14 @@ All hardware results below come from one retail **Hyperice Venom 2 Back** (Model
 | Local control session | Writing the wrap's 16-byte `0xFEE2` greeting held the session open (`12.67 s+` and full multi-minute runs) across repeated reconnects, including after the Hyperice app connected in between |
 | Live wrap temperature | Characteristic `b8690002` streamed `1.0 Hz` temperature in `0.1 °F`: `70.6 °F` (`21.4 °C`) at room temperature, `113.0 °F` (`45.0 °C`) at Level 1 steady state, and `92.3 -> 90.3 °F` during cooldown |
 | Controls and echoes | Every `ATT_WRITE_REQ` across Heat (`0..3`), Vibration (`0..3`), Duration (`300..1800 s` in `300 s` steps), Start (`0x02`), and Pause/Stop (`0x01`) echoed an `ATT_NOTIFY` within `35–65 ms` |
-| Physical pod buttons | Pressing the pod's Heat (`1 -> 2 -> 3`) and Vibration (`steady -> intermittent -> pattern`) buttons pushed BLE notifications within `~200–260 ms` |
+| Physical pod buttons | Pressing the pod's Heat (`1 -> 2 -> 3`) and Vibration (`steady -> intermittent -> pattern`) buttons pushed BLE notifications within `~200–260 ms` (used by setup's live physical ownership check) |
 | Battery under load | `0x2A19` dipped `100% -> 40%` under heater and motor load while `running` and returned to `93%` on `idle`; the integration holds resting battery during `running` so graphs stay steady |
 | Mid-session disconnect | Dropping Bluetooth while `running` left heating (`113.0 °F`) and countdown (`853 -> 751 s`) running on the wrap until stopped or expired |
 | 18V charger cutoff | Plugging in the 18V charger notified `state = 0x03` (`charging`), closed BLE `+66 ms` later, and stopped advertising while charging |
 
 **Not tested on hardware yet**
 
+- **One-time Hyperice account sign-in (`hyperice_account.py`):** implemented from `com.hyperice.app` `v2.8.1`'s Okta OAuth2 PKCE configuration, `v1/auth/okta-token-exchange`, and `v1/device/salts` schemas and unit-tested against mocked responses; live sign-in against `auth.hyperice.com` has not yet been exercised from Home Assistant. If Okta requires SSO or two-factor authentication, use **Sign in with a browser link** or **Paste a greeting you already have**.
 - **Venom 2 Leg (`22100 001-00`) and Venom 2 Shoulder (`22200 001-21/22`):** the Hyperice app uses the same `Venom 2` (`model 13`) entry and GATT layout for Back, Leg, and Shoulder, but physical Leg and Shoulder wraps have not been tested yet.
 - **Venom Go (`model 14`):** uses a separate `6e69...` GATT service in static protocol notes ([docs/protocol.md](docs/protocol.md)) and is **not** enabled or claimed as supported.
 - **Fault codes `1..4`** (`low_battery`, `sensor_out_of_bounds`, `sensor_not_changing`, `unknown_fault`): only `0` (`none`) occurred on the healthy retail unit; fault labels come from the Hyperice app.
@@ -120,29 +120,33 @@ All screenshots below come from simulated Venom 2 wraps in Home Assistant.
 
 1. Unplug the 18V charger from the wrap and press its power button so the blue indicator blinks. (Close the Hyperice phone app so it does not grab the single Bluetooth slot.)
 2. Go to **Settings -> Devices & services**: Home Assistant discovers `Venom 2 (<6-char ID>)` automatically, or click **Add Integration -> Hyperice BLE**.
-3. Pick **Read-only** (no greeting needed) or **Local control** (enter your wrap's 32-character hex session greeting).
+3. Choose how to set up the wrap:
+   - **Sign in to Hyperice once (local control):** enter your Hyperice email and password once. Home Assistant computes the 16-byte Bluetooth greeting for this wrap, logs out, and immediately forgets your password, tokens, and model key.
+   - **Sign in with a browser link:** if your Hyperice account uses Google, Apple, or two-factor sign-in, open the sign-in link in your browser and paste the `com.okta.hyperice:/login?code=...` redirect URL.
+   - **Paste a greeting you already have:** paste a saved 32-character hexadecimal `0xFEE2` greeting with zero network requests.
+   - **Read-only (no sign-in needed):** read wrap temperature, battery, remaining time, and state locally with zero writes.
+4. **Confirm on the wrap:** before enabling local heating/vibration controls (and optionally in read-only mode), Home Assistant connects over Bluetooth and waits up to 30 seconds for you to **press the vibration (wavy) button or heat button once on the Venom 2 pod**, restoring the idle LED state right after confirming so you never add a neighbor's or roommate's wrap by mistake.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/setup-mode-dark.png">
-    <img src="docs/images/setup-mode-light.png" alt="Setup dialog showing signal strength, Bluetooth proxy name, Bluetooth address, and choice between Read-only and Local control mode" width="560">
+    <img src="docs/images/setup-mode-light.png" alt="Setup menu showing signal strength, Bluetooth proxy name, Bluetooth address, and four setup choices" width="560">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/setup-control-dark.png">
-    <img src="docs/images/setup-control-light.png" alt="Setup dialog asking for the 32 hexadecimal character session greeting in Local control mode" width="560">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/setup-login-dark.png">
+    <img src="docs/images/setup-login-light.png" alt="One-time Hyperice sign-in dialog explaining that credentials and tokens are discarded right after computing the Bluetooth greeting" width="560">
   </picture>
 </p>
 
-## Getting your 16-byte session greeting
-
-Read-only mode needs nothing. If you want Local Control mode, you copy the 16-byte (`32` hex character) value your phone writes once to characteristic `0000fee2-0000-1000-8000-00805f9b34fb` when connecting in the official Hyperice app:
-
-1. Enable **Bluetooth HCI snoop log** in Android Developer Options (or use Xcode **PacketLogger** on iOS/macOS), open the Hyperice app, and connect once to your Venom 2 wrap.
-2. Open the capture in Wireshark and filter by `btatt.opcode == 0x12 && btatt.uuid16 == 0xfee2`.
-3. Copy the 32 hexadecimal characters of the `Value` field (for example, `1020304050607001aabbccddeeff0011`) and paste them into **Configure -> Local control** in Home Assistant. Turn Bluetooth off in the Hyperice phone app afterward so Home Assistant has the connection slot.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/setup-verify-dark.png">
+    <img src="docs/images/setup-verify-light.png" alt="Live Bluetooth verification dialog asking the user to press the vibration or heat button once on the Venom 2 wrap" width="560">
+  </picture>
+</p>
 
 ## Entities
 
@@ -217,6 +221,7 @@ actions:
 
 Because a Venom 2 wrap heats up to **`55 °C` (`131 °F`)**, follow Hyperice's safety instructions at all times (never leave a heating wrap unattended, never sleep while wearing it, and avoid high heat on bare skin):
 
+- **Physical button confirmation before control:** Setup requires a live physical press of the pod's vibration or heat button before saving local heating/vibration control, preventing accidental control of another wrap in range.
 - **On-device disconnect behavior:** If Bluetooth disconnects mid-session, **the wrap continues heating on its internal timer** until `Remaining time` reaches `0`. Never rely on turning off Bluetooth or unloading the integration to stop heat—use `Stop session` or the physical power button.
 - **Strict range limits:** `ha-hyperice-ble` only sends heat values `0..3` and durations `300..1800 s` (`5..30 min`), matching the official app.
 - **Refused non-user registers:** Writes to firmware-update characteristics (`0xFEE1`, `0xFE59`, `8ec90002-...`) and read-only status registers (`b8690002`, `b8690003`, `b8690006`) are hard-blocked in `custom_components/hyperice_ble/protocol/`.
@@ -229,7 +234,8 @@ Because a Venom 2 wrap heats up to **`55 °C` (`131 °F`)**, follow Hyperice's s
 ## Troubleshooting
 
 - **Wrap not found during setup:** Unplug the 18V charger, press the pod's power button so the blue LED blinks, and ensure the Hyperice phone app is closed.
-- **Repair notice *"closed the session after receiving the greeting"*:** Double-check that the 32 hex characters under **Configure** came from characteristic `0xFEE2` for *this* wrap's Bluetooth address.
+- **No button press detected during verification:** Make sure the blue LED on the pod is blinking (not solid off or on the charger), then tap the wavy vibration button or heat button once while the spinner is shown.
+- **Repair notice *"closed the session after receiving the greeting"*:** Open **Configure** on the integration entry and run **Sign in to Hyperice once** (or **Sign in with a browser link**) to refresh the greeting for this wrap.
 
 ## Help verify your wrap
 
