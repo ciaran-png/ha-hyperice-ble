@@ -113,6 +113,13 @@ All screenshots below come from simulated Venom 2 wraps in Home Assistant.
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=ciaran-png&repository=ha-hyperice-ble&category=integration)
 
+On Home Assistant 2026.11 and newer, with the built-in Marketplace:
+
+1. Go to **Settings > Marketplace**, choose **Add from link** and enter `https://github.com/ciaran-png/ha-hyperice-ble` (or click the button above). Home Assistant asks you to connect a GitHub account for repositories outside the catalog.
+2. Install **Hyperice BLE**. Home Assistant goes straight to its setup. No restart is needed, unless it asks for one.
+
+On Home Assistant 2026.10, with HACS:
+
 1. Open **HACS** in Home Assistant, add `https://github.com/ciaran-png/ha-hyperice-ble` as a custom repository of category **Integration** (or click the button above), and install **Hyperice BLE**.
 2. Restart Home Assistant.
 
